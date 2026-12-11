@@ -5,16 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Analyst Portfolio</title>
 <meta name="description" content="Data analyst portfolio: projects, current work, and learning notes.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#090A0F;--card:#12161F;--line:#252C3B;--text:#F8FAFC;--mute:#A8B3C5;--blue:#38BDF8;--amber:#FBBF24}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,sans-serif;overflow-wrap:anywhere}
-h1,h2,h3,.brand{font-family:Poppins,sans-serif;line-height:1.2}
-h1{font-size:clamp(2.1rem,5vw,3.6rem);letter-spacing:-.02em}
-h2{font-size:clamp(1.6rem,3.5vw,2.3rem)}
-h3{font-size:1.15rem}
+body{background:var(--bg);color:var(--text);font:400 16px/1.7 'Plus Jakarta Sans',sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;line-height:1.18;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);letter-spacing:-.02em}
+h3{font-size:1.2rem;font-weight:600}
 a{color:var(--blue);text-decoration:none}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 .wrap{width:min(1120px,100% - 40px);margin:auto}
@@ -27,7 +27,7 @@ nav{display:flex;align-items:center;gap:22px;min-height:68px;flex-wrap:wrap}
 #links{display:flex;gap:22px}
 #links a{color:var(--mute)}
 #menu{display:none}
-.btn{display:inline-block;font:600 .92rem Poppins,sans-serif;padding:11px 20px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer}
+.btn{display:inline-block;font:600 .92rem 'Plus Jakarta Sans',sans-serif;padding:11px 20px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer}
 .btn:hover{border-color:var(--blue)}
 .btn.main{background:var(--blue);border-color:var(--blue);color:#04121C}
 .row{display:flex;gap:12px;flex-wrap:wrap}
@@ -39,12 +39,12 @@ svg.plot{width:100%;height:auto;display:block;margin:10px 0}
 .plot .group{opacity:0}
 .split .group{opacity:1}.split .all{opacity:.15}
 .split .g0{fill:var(--blue)}.split .g1{fill:var(--amber)}.split .g2{fill:#F472B6}
-.mono,.tag{font:500 .76rem 'JetBrains Mono',monospace;color:var(--mute)}
+.mono,.tag{font:500 .8rem 'Plus Jakarta Sans',sans-serif;letter-spacing:.01em;color:var(--mute)}
 .tag{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:2px 8px;margin:0 6px 6px 0}
 .stats{display:flex;gap:36px;margin-top:32px;flex-wrap:wrap}
-.stats b{display:block;font:600 1.7rem 'JetBrains Mono',monospace;color:var(--amber)}
+.stats b{display:block;font:600 1.85rem 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--amber)}
 .spot{border-color:var(--amber);padding:32px}
-.spot h4{color:var(--amber);margin-top:14px;font-family:Poppins}
+.spot h4{color:var(--amber);margin-top:14px;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.02rem}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .card{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .card p{color:var(--mute)}
@@ -163,7 +163,7 @@ const SITE = {
   kaggle: "https://www.kaggle.com/mdfahimhasanjalaney"
 };
 
-// PINNED PROJECT
+// PINNED PROJECT (same project as your main completed project; update below whenever you want to pin another completed project)
 const PINNED = {
   title: "Customer Re-Engagement & Churn Prevention Engine",
   problem: "Predicting 30+ day late returns in e-grocery across 206,209 customers while accounting for capped gaps and individual shopping rhythms.",
